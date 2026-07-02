@@ -28,4 +28,4 @@ Font Awesome for sidebar icons, image files for player icons
 
 Deployment
 
-Deployed as a Static Site on Render with auto-deploy from GitHub.
+Deployed as a Static Site on Render with auto-deploy from Github.
